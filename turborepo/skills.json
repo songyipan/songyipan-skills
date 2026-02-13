@@ -1,0 +1,4 @@
+{
+  "skill-name": "turborepo",
+  "skill-description": "Turborepo monorepo build system guidance. Triggers on: turbo.json, task pipelines"
+}
